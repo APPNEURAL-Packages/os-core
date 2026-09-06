@@ -1,7 +1,7 @@
 {
   "name": "@appneural/os-core",
   "version": "0.1.0",
-  "description": "Core helpers, errors, and primitives for Appneural OS packages.",
+  "description": "Core helpers, errors, and primitives for APPNEURAL OS packages.",
   "type": "module",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
